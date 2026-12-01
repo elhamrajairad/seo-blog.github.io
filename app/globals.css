@@ -1,0 +1,65 @@
+:root {
+  --bg: #ffffff;
+  --text: #1f2933;
+  --muted: #5f6b7a;
+  --link: #1d4ed8;
+  --border: #e3e7ec;
+  --max: 42rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14181d;
+    --text: #e6e9ed;
+    --muted: #9aa5b1;
+    --link: #8ab4ff;
+    --border: #2a313a;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Vazirmatn, Tahoma, system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.9;
+}
+
+main { flex: 1; padding-block: 2rem; }
+
+.container { width: 100%; max-width: var(--max); margin-inline: auto; padding-inline: 1.25rem; }
+
+a { color: var(--link); }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+
+.site-header { border-bottom: 1px solid var(--border); }
+.header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; }
+.site-name { font-weight: 700; font-size: 1.15rem; color: var(--text); text-decoration: none; }
+.nav { display: flex; gap: 1.25rem; list-style: none; margin: 0; padding: 0; }
+.nav a { text-decoration: none; }
+.nav a:hover { text-decoration: underline; }
+
+.site-footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
+.site-footer p { margin: 1.25rem 0; }
+
+h1 { font-size: 2rem; line-height: 1.4; margin: 0 0 0.5rem; }
+h2 { line-height: 1.5; }
+.lead { color: var(--muted); margin-top: 0; }
+time { color: var(--muted); font-size: 0.9rem; }
+
+.post-list { list-style: none; margin: 2rem 0 0; padding: 0; }
+.post-list li { padding-block: 1.25rem; border-top: 1px solid var(--border); }
+.post-list h2 { font-size: 1.3rem; margin: 0 0 0.25rem; }
+.post-list p { margin: 0.5rem 0 0; }
+
+.post-body { margin-top: 1.5rem; }
+.post-body img { max-width: 100%; height: auto; }
+.post-body pre { overflow-x: auto; padding: 1rem; border: 1px solid var(--border); direction: ltr; text-align: left; }
+.post-body code { direction: ltr; unicode-bidi: embed; }
+.post-body blockquote { margin-inline: 0; padding-inline-start: 1rem; border-inline-start: 3px solid var(--border); color: var(--muted); }
