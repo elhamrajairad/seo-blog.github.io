@@ -1,7 +1,10 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  // خروجی استاتیک برای GitHub Pages (پوشه‌ی out ساخته می‌شود)
-  output: "export",
-};
+  output: 'export',
+  basePath: '/seo-blog',
+  assetPrefix: '/seo-blog/',
+  images: { unoptimized: true },
+  trailingSlash: true,
+}
 
-module.exports = nextConfig;
+module.exports = nextConfig
