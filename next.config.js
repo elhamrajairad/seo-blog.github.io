@@ -1,8 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   output: 'export',
-  basePath: '/seo-blog',
-  assetPrefix: '/seo-blog/',
+  basePath: '/seo-blog.github.io',
+  assetPrefix: '/seo-blog.github.io/',
   images: { unoptimized: true },
   trailingSlash: true,
 }
