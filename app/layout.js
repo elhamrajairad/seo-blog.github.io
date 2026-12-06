@@ -27,7 +27,7 @@ export default function RootLayout({ children }) {
         <main className="container">{children}</main>
         <Footer />
       </body>
-  <GoogleAnalytics gaId="G-XXXXXXXXXX" />
+  <GoogleAnalytics gaId="G-H5NQX7NMTE" />
     </html>
   );
 }
